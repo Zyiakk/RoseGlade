@@ -1,0 +1,11 @@
+[
+ {"name": "caption", "loc": [1800, 900, 420], "rot": [-6, 200, 0], "fov": 75},
+ {"name": "glade_from_start", "loc": [0, 0, 260], "rot": [-4, 180, 0], "fov": 80},
+ {"name": "pavilion_place", "loc": [-900, 900, 600], "rot": [-35, -90, 0], "fov": 70},
+ {"name": "pond_place", "loc": [750, -1100, 650], "rot": [-35, 90, 0], "fov": 70},
+ {"name": "glade_top", "loc": [0, 0, 9000], "rot": [-90, 0, 0], "fov": 60},
+ {"name": "hills", "loc": [-12000, -12000, 1500], "rot": [-5, 45, 0], "fov": 80},
+ {"name": "border_inside", "loc": [21000, 0, 600], "rot": [0, 0, 0], "fov": 80},
+ {"name": "glade_dusk", "loc": [0, 0, 260], "rot": [-2, 270, 0], "fov": 80, "tod": 0.76},
+ {"name": "glade_night", "loc": [0, 0, 260], "rot": [10, 180, 0], "fov": 80, "tod": 0.9}
+]

@@ -1,0 +1,7 @@
+# Nur, was die Skripte dieses Repos neu erzeugen
+build/
+*.pak
+__pycache__/
+.idea
+.pytest_cache/
+!versions/**/*.pak
